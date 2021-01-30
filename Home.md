@@ -1,4 +1,4 @@
-Welcome to the JRGZ3Python wiki!
+### Welcome to the JRGZ3Python wiki!
 
 ZuseZ3Pyhton use 5 five special data Types:
 
