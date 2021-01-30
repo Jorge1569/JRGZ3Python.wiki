@@ -1,6 +1,6 @@
 ### Welcome to the JRGZ3Python wiki!
 
-##DataTypes
+## DataTypes
 
 ZuseZ3Pyhton use 5 five special data Types:
 
