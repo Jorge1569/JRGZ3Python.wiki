@@ -2,7 +2,7 @@
 
 ## DataTypes
 
-ZuseZ3Pyhton use 5 five special data Types:
+JRGZ3Pyhton use 5 five special data Types:
 
 1 - shortZ3
 
